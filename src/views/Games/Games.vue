@@ -37,6 +37,11 @@ const games = [
         title: '2048（质数版）',
         desc: '新产生的数只有质数的 2048',
     },
+    {
+        name: 'Minesweeper',
+        title: '扫雷',
+        desc: 'Win 3.1 扫雷',
+    },
 ]
 </script>
 

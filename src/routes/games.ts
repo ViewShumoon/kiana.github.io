@@ -25,4 +25,12 @@ export default [
             title: "2048"
         }
     },
+    {
+        path: '/Games/Minesweeper',
+        name: 'Minesweeper',
+        component: () => import("@/views/Games/Minesweeper.vue"),
+        meta: {
+            title: "Minesweeper"
+        }
+    },
 ] satisfies RouteRecordRaw[]
