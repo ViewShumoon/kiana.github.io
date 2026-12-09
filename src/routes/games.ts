@@ -17,4 +17,12 @@ export default [
             title: "Tetris"
         }
     },
+    {
+        path: '/Games/2048',
+        name: '2048',
+        component: () => import("@/views/Games/2048.vue"),
+        meta: {
+            title: "2048"
+        }
+    },
 ] satisfies RouteRecordRaw[]

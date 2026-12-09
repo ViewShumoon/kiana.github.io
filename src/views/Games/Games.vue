@@ -32,6 +32,11 @@ const games = [
         title: '俄罗斯方块',
         desc: '',
     },
+    {
+        name: '2048',
+        title: '2048（质数版）',
+        desc: '新产生的数只有质数的 2048',
+    },
 ]
 </script>
 
